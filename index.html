@@ -613,37 +613,37 @@
 
         <!-- Feature 5: Live Counter "21 рік у цифрах" -->
         <section id="sec-life-counter" class="px-4 md:px-8 pb-6">
-          <div class="rounded-2xl p-5 bg-gradient-to-br from-[#13221a] via-[#181818] to-[#1d1626] border border-[#1db954]/25">
-            <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
-              <div>
+          <div class="rounded-2xl p-4 sm:p-5 bg-gradient-to-br from-[#13221a] via-[#181818] to-[#1d1626] border border-[#1db954]/25 overflow-hidden">
+            <div class="flex flex-wrap items-center justify-between gap-2.5 mb-4">
+              <div class="min-w-0">
                 <h2 class="text-lg sm:text-xl font-bold tracking-tight text-white flex items-center gap-2">
                   <span>⏳</span>
                   <span>21 рік у цифрах</span>
                 </h2>
                 <p class="text-xs text-[#b3b3b3] mt-0.5">Живий відлік із 26 грудня 2005 року — кожна секунда має значення</p>
               </div>
-              <span id="counterBirthdayPill" class="text-[11px] font-bold uppercase tracking-wider px-3 py-1 rounded-full bg-[#1db954]/15 text-[#1ed760] border border-[#1db954]/30 tabular-nums">Рахуємо...</span>
+              <span id="counterBirthdayPill" class="inline-flex items-center max-w-full text-[10px] sm:text-[11px] font-bold uppercase tracking-wider px-3 py-1.5 rounded-full bg-[#1db954]/15 text-[#1ed760] border border-[#1db954]/30 tabular-nums leading-snug">Рахуємо...</span>
             </div>
-            <div class="grid grid-cols-2 lg:grid-cols-4 gap-3">
-              <div class="rounded-xl p-4 bg-black/30 border border-white/10">
-                <p class="text-[11px] font-bold uppercase tracking-wider text-amber-300">Днів життя</p>
-                <p id="counterDays" class="text-2xl sm:text-3xl font-black text-white mt-1 tabular-nums">0</p>
-                <p class="text-[11px] text-[#b3b3b3] mt-1">сонячних ранків</p>
+            <div class="grid grid-cols-2 lg:grid-cols-4 gap-2.5 sm:gap-3">
+              <div class="min-w-0 overflow-hidden rounded-xl p-3 sm:p-4 bg-black/30 border border-white/10">
+                <p class="text-[10px] sm:text-[11px] font-bold uppercase tracking-wider text-amber-300 leading-tight">Днів життя</p>
+                <p id="counterDays" class="font-black text-white mt-1.5 tabular-nums tracking-tight leading-tight whitespace-nowrap" style="font-size: clamp(0.95rem, 4.3vw, 1.875rem);">0</p>
+                <p class="text-[10px] sm:text-[11px] text-[#b3b3b3] mt-1 leading-tight">сонячних ранків</p>
               </div>
-              <div class="rounded-xl p-4 bg-black/30 border border-white/10">
-                <p class="text-[11px] font-bold uppercase tracking-wider text-pink-300">Годин натхнення</p>
-                <p id="counterHours" class="text-2xl sm:text-3xl font-black text-white mt-1 tabular-nums">0</p>
-                <p class="text-[11px] text-[#b3b3b3] mt-1">моментів творчості</p>
+              <div class="min-w-0 overflow-hidden rounded-xl p-3 sm:p-4 bg-black/30 border border-white/10">
+                <p class="text-[10px] sm:text-[11px] font-bold uppercase tracking-wider text-pink-300 leading-tight">Годин натхнення</p>
+                <p id="counterHours" class="font-black text-white mt-1.5 tabular-nums tracking-tight leading-tight whitespace-nowrap" style="font-size: clamp(0.95rem, 4.3vw, 1.875rem);">0</p>
+                <p class="text-[10px] sm:text-[11px] text-[#b3b3b3] mt-1 leading-tight">моментів творчості</p>
               </div>
-              <div class="rounded-xl p-4 bg-black/30 border border-white/10">
-                <p class="text-[11px] font-bold uppercase tracking-wider text-purple-300">Хвилин музики</p>
-                <p id="counterMinutes" class="text-2xl sm:text-3xl font-black text-white mt-1 tabular-nums">0</p>
-                <p class="text-[11px] text-[#b3b3b3] mt-1">у твоєму ритмі</p>
+              <div class="min-w-0 overflow-hidden rounded-xl p-3 sm:p-4 bg-black/30 border border-white/10">
+                <p class="text-[10px] sm:text-[11px] font-bold uppercase tracking-wider text-purple-300 leading-tight">Хвилин музики</p>
+                <p id="counterMinutes" class="font-black text-white mt-1.5 tabular-nums tracking-tight leading-tight whitespace-nowrap" style="font-size: clamp(0.95rem, 4.3vw, 1.875rem);">0</p>
+                <p class="text-[10px] sm:text-[11px] text-[#b3b3b3] mt-1 leading-tight">у твоєму ритмі</p>
               </div>
-              <div class="rounded-xl p-4 bg-black/30 border border-[#1db954]/30">
-                <p class="text-[11px] font-bold uppercase tracking-wider text-[#1ed760]">Секунд сяйва</p>
-                <p id="counterSeconds" class="text-2xl sm:text-3xl font-black text-[#1ed760] mt-1 tabular-nums">0</p>
-                <p class="text-[11px] text-[#b3b3b3] mt-1">і це тільки початок</p>
+              <div class="min-w-0 overflow-hidden rounded-xl p-3 sm:p-4 bg-black/30 border border-[#1db954]/30">
+                <p class="text-[10px] sm:text-[11px] font-bold uppercase tracking-wider text-[#1ed760] leading-tight">Секунд сяйва</p>
+                <p id="counterSeconds" class="font-black text-[#1ed760] mt-1.5 tabular-nums tracking-tight leading-tight whitespace-nowrap" style="font-size: clamp(0.95rem, 4.3vw, 1.875rem);">0</p>
+                <p class="text-[10px] sm:text-[11px] text-[#b3b3b3] mt-1 leading-tight">і це тільки початок</p>
               </div>
             </div>
           </div>
@@ -3049,6 +3049,7 @@
           pillEl.textContent = `До 21-річчя: ${d}д ${String(h).padStart(2, "0")}:${String(m).padStart(2, "0")}:${String(s).padStart(2, "0")}`;
         } else {
           pillEl.textContent = "🎂 З 21-річчям! Головна сцена твоя";
+          pillEl.className = "inline-flex items-center max-w-full text-[10px] sm:text-[11px] font-extrabold uppercase tracking-wider px-3 py-1.5 rounded-full bg-gradient-to-r from-amber-400/25 via-pink-500/25 to-[#1db954]/25 text-amber-200 border border-amber-300/50 tabular-nums leading-snug shadow-[0_0_16px_rgba(251,191,36,0.25)]";
         }
       }
 
